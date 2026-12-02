@@ -1,46 +1,46 @@
 {
- "actualizado": "2026-12-01T01:02:50Z",
+ "actualizado": "2026-12-02T01:29:25Z",
  "anios_media": 10,
  "fed": [
   {
    "id": "fed_sup",
    "nombre": "Tasa Fed: rango objetivo (techo)",
-   "fecha": "2026-11-27",
+   "fecha": "2026-11-30",
    "valor": 4.0,
    "ytd_pb": 25.0,
    "ytd_pct": 6.666666666666665,
-   "media": 2.6263440860215055,
-   "media_desde": "2016-11-28",
-   "desvio_pb": 137.36559139784944,
-   "desvio_pct": 52.30296827021495,
+   "media": 2.6294340374651255,
+   "media_desde": "2016-12-01",
+   "desvio_pb": 137.05659625348744,
+   "desvio_pct": 52.123991056879774,
    "fuente": "Fed de Nueva York",
    "desactualizado": false
   },
   {
    "id": "fed_inf",
    "nombre": "Tasa Fed: rango objetivo (piso)",
-   "fecha": "2026-11-27",
+   "fecha": "2026-11-30",
    "valor": 3.75,
    "ytd_pb": 25.0,
    "ytd_pct": 7.14285714285714,
-   "media": 2.3763440860215055,
-   "media_desde": "2016-11-28",
-   "desvio_pb": 137.36559139784944,
-   "desvio_pct": 57.80542986425339,
+   "media": 2.3794340374651255,
+   "media_desde": "2016-12-01",
+   "desvio_pb": 137.05659625348744,
+   "desvio_pct": 57.60050251256281,
    "fuente": "Fed de Nueva York",
    "desactualizado": false
   },
   {
    "id": "effr",
    "nombre": "Tasa Fed efectiva (EFFR)",
-   "fecha": "2026-11-27",
-   "valor": 3.88,
-   "ytd_pb": 23.99999999999998,
-   "ytd_pct": 6.593406593406592,
-   "media": 2.4851135005973712,
-   "media_desde": "2016-11-28",
-   "desvio_pb": 139.48864994026286,
-   "desvio_pct": 56.12968981365745,
+   "fecha": "2026-11-30",
+   "valor": 3.89,
+   "ytd_pb": 25.0,
+   "ytd_pct": 6.868131868131866,
+   "media": 2.4881944998007173,
+   "media_desde": "2016-12-01",
+   "desvio_pb": 140.1805500199283,
+   "desvio_pct": 56.33826054641449,
    "fuente": "Fed de Nueva York",
    "desactualizado": false
   }
@@ -58,7 +58,7 @@
    "desvio_pb": 177.50240192153726,
    "desvio_pct": 70.85992172505327,
    "fuente": "Tesoro de EE.UU.",
-   "desactualizado": false
+   "desactualizado": true
   },
   {
    "id": "3m",
@@ -72,7 +72,7 @@
    "desvio_pb": 174.51721377101683,
    "desvio_pct": 67.7782061965945,
    "fuente": "Tesoro de EE.UU.",
-   "desactualizado": false
+   "desactualizado": true
   },
   {
    "id": "6m",
@@ -86,7 +86,7 @@
    "desvio_pb": 187.38110488390714,
    "desvio_pct": 71.35096079094909,
    "fuente": "Tesoro de EE.UU.",
-   "desactualizado": false
+   "desactualizado": true
   },
   {
    "id": "1a",
@@ -100,7 +100,7 @@
    "desvio_pb": 201.9703763010408,
    "desvio_pct": 77.07921472767549,
    "fuente": "Tesoro de EE.UU.",
-   "desactualizado": false
+   "desactualizado": true
   },
   {
    "id": "2a",
@@ -114,7 +114,7 @@
    "desvio_pb": 212.67654123298638,
    "desvio_pct": 81.38440469005155,
    "fuente": "Tesoro de EE.UU.",
-   "desactualizado": false
+   "desactualizado": true
   },
   {
    "id": "5a",
@@ -128,7 +128,7 @@
    "desvio_pb": 204.55924739791834,
    "desvio_pct": 75.36055122046903,
    "fuente": "Tesoro de EE.UU.",
-   "desactualizado": false
+   "desactualizado": true
   },
   {
    "id": "10a",
@@ -142,7 +142,7 @@
    "desvio_pb": 198.0504403522818,
    "desvio_pct": 67.14722360963322,
    "fuente": "Tesoro de EE.UU.",
-   "desactualizado": false
+   "desactualizado": true
   },
   {
    "id": "30a",
@@ -156,7 +156,7 @@
    "desvio_pb": 196.22017614091263,
    "desvio_pct": 58.61170899698662,
    "fuente": "Tesoro de EE.UU.",
-   "desactualizado": false
+   "desactualizado": true
   },
   {
    "id": "10a2a",
@@ -170,7 +170,7 @@
    "desvio_pb": -14.626100880704612,
    "desvio_pct": null,
    "fuente": "Tesoro de EE.UU.",
-   "desactualizado": false
+   "desactualizado": true
   }
  ],
  "grafico": {
