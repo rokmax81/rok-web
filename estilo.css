@@ -54,3 +54,6 @@ ol.episodios li:last-child { border-bottom: 1px solid #ccc; }
 .ep-num { display: inline-block; min-width: 1.6em; }
 .ep-sinopsis { margin: 0; }
 .nav-temp { text-align: center; font-size: 11pt; margin-top: 18px; }
+
+/* Restaurantes */
+.rest-dato { font-weight: normal; font-size: 11pt; color: #444; }
